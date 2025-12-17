@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TubeDownload Pro</string>
+    <string name="hint_url">https://youtube.com/...</string>
+    <string name="btn_get_info">ANALIZAR VIDEO</string>
+    <string name="btn_download">DESCARGAR MP4</string>
+    <string name="label_format">FORMATO:</string>
+    <string name="label_duration">Duración:</string>
+    <string name="label_size">Tamaño:</string>
+    <string name="label_quality">Calidad:</string>
+    <string name="label_expires">Expira:</string>
+    <string name="status_analyzing">Analizando video...</string>
+    <string name="status_downloading">Descargando...</string>
+    <string name="status_complete">Descarga completa</string>
+    <string name="status_error">Error de conexión</string>
+</resources>
